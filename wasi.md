@@ -1,2 +1,0 @@
-- [WebAssembly on Kubernetes](https://nigelpoulton.com/webassembly-on-kubernetes-ultimate-hands-on/)
-  - required: d4d, k3d shim from deislab
